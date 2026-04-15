@@ -1,0 +1,116 @@
+/* Container */
+.skills-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+  min-height: 100vh;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #2d2e32;
+  margin-bottom: 30px;
+}
+
+.uapi {
+  margin-top: 50px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.8rem;
+  color: #444;
+}
+
+/* Skills Timeline */
+.skillcard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 50px;
+}
+
+/* Vertical Line */
+.skillcard::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  height: 100%;
+  width: 4px;
+  background: linear-gradient(#6c63ff, #4facfe);
+  border-radius: 5px;
+}
+
+/* Skill Item */
+.timeline-item {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 15px 20px;
+  border-radius: 12px;
+  position: relative;
+  font-weight: 500;
+  color: #333;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+/* Dot */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -25px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  background: #6c63ff;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(108,99,255,0.5);
+}
+
+/* Hover Effect */
+.timeline-item:hover {
+  transform: translateX(8px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+/* API Users Grid */
+.dataapi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* User Card */
+.idapi {
+  background: linear-gradient(135deg, #ffffff, #f1f5ff);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  border: 1px solid #e0e7ff;
+}
+
+/* Hover Animation */
+.idapi:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(79,172,254,0.3);
+}
+
+/* Text Styling */
+.idapi strong {
+  font-size: 1.1rem;
+  color: #2d2e32;
+}
+
+.idapi p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 0.9rem;
+}
